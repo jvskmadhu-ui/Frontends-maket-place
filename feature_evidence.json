@@ -1,0 +1,269 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-implement-internet-identity-authentication-and-persist-a-user-profile-that-includes-role-selection-client-freelancer-admin-with-role-based-access-control-enforced-across-the-app",
+      "featureTitle": "Implement Internet Identity authentication and persist a user profile that includes role selection (Client, Freelancer, Admin) with role-based access control enforced across the app.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/auth/LoginButton.tsx",
+        "frontend/src/components/auth/ProfileSetupModal.tsx",
+        "frontend/src/components/layout/AppLayout.tsx",
+        "frontend/src/hooks/useCurrentUser.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-backend-data-models-and-crud-apis-for-freelancer-gigs-with-fields-title-description-category-price-delivery-time-and-image-urls-include-public-gig-listing-and-gig-detail-retrieval",
+      "featureTitle": "Create backend data models and CRUD APIs for freelancer gigs with fields: title, description, category, price, delivery time, and image URLs; include public gig listing and gig detail retrieval.",
+      "files": [
+        "frontend/src/components/services/ServiceCard.tsx",
+        "frontend/src/pages/services/ServiceDetailPage.tsx",
+        "frontend/src/pages/services/ServiceEditorPage.tsx",
+        "frontend/src/pages/services/ServicesListPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-browse-search-for-gigs-keyword-search-filter-by-category-and-price-range-and-sort-by-newest-and-price",
+      "featureTitle": "Implement browse/search for gigs: keyword search, filter by category and price range, and sort by newest and price.",
+      "files": [
+        "frontend/src/pages/services/ServicesListPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-an-order-system-where-a-client-can-purchase-a-gig-and-create-an-order-support-order-statuses-pending-in-progress-delivered-completed-enforce-role-based-transitions-freelancer-updates-status-client-marks-completed",
+      "featureTitle": "Implement an order system where a Client can purchase a gig and create an order; support order statuses: Pending, In Progress, Delivered, Completed; enforce role-based transitions (Freelancer updates status; Client marks completed).",
+      "files": [
+        "frontend/src/components/orders/OrderStatusBadge.tsx",
+        "frontend/src/pages/dashboards/ClientOrdersPage.tsx",
+        "frontend/src/pages/dashboards/FreelancerOrdersPage.tsx",
+        "frontend/src/pages/orders/OrderDetailPage.tsx",
+        "frontend/src/pages/services/ServiceDetailPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-messaging-between-client-and-freelancer-linked-to-a-specific-order-with-persistent-history-stored-in-the-backend-use-a-non-realtime-ux-polling-refresh-compatible-with-platform-constraints",
+      "featureTitle": "Implement messaging between client and freelancer linked to a specific order, with persistent history stored in the backend; use a non-realtime UX (polling/refresh) compatible with platform constraints.",
+      "files": [
+        "frontend/src/components/messages/MessageComposer.tsx",
+        "frontend/src/components/messages/MessageThread.tsx",
+        "frontend/src/pages/orders/OrderDetailPage.tsx",
+        "frontend/src/pages/orders/OrderMessagesPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-reviews-and-ratings-only-the-client-can-leave-a-1-5-star-review-after-an-order-is-completed-show-reviews-on-the-gig-page-and-compute-display-average-rating",
+      "featureTitle": "Implement reviews and ratings: only the Client can leave a 1–5 star review after an order is Completed; show reviews on the gig page and compute/display average rating.",
+      "files": [
+        "frontend/src/components/reviews/ReviewList.tsx",
+        "frontend/src/pages/services/ServiceDetailPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-role-based-dashboards-client-my-orders-messages-profile-freelancer-my-gigs-orders-earnings-summary-messages-admin-view-users-view-gigs-delete-users-gigs",
+      "featureTitle": "Create role-based dashboards: Client (My Orders, Messages, Profile), Freelancer (My Gigs, Orders, Earnings summary, Messages), Admin (view users, view gigs, delete users/gigs).",
+      "files": [
+        "frontend/src/components/common/ConfirmDialog.tsx",
+        "frontend/src/components/layout/AppLayout.tsx",
+        "frontend/src/pages/dashboards/AdminDashboardPage.tsx",
+        "frontend/src/pages/dashboards/ClientDashboardPage.tsx",
+        "frontend/src/pages/dashboards/ClientMessagesPage.tsx",
+        "frontend/src/pages/dashboards/FreelancerDashboardPage.tsx",
+        "frontend/src/pages/dashboards/FreelancerGigsPage.tsx",
+        "frontend/src/pages/dashboards/FreelancerMessagesPage.tsx",
+        "frontend/src/pages/dashboards/ProfilePage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-optional-stripe-payments-that-fail-gracefully-provide-a-configuration-driven-payment-step-and-store-payment-status-on-orders-when-stripe-keys-config-are-missing-the-app-still-runs-and-users-can-create-orders-without-crashing",
+      "featureTitle": "Add optional Stripe payments that fail gracefully: provide a configuration-driven payment step and store payment status on orders; when Stripe keys/config are missing, the app still runs and users can create orders without crashing.",
+      "files": [
+        "frontend/src/pages/dashboards/AdminDashboardPage.tsx",
+        "frontend/src/pages/orders/OrderDetailPage.tsx",
+        "frontend/src/pages/payments/PaymentFailurePage.tsx",
+        "frontend/src/pages/payments/PaymentSuccessPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-app-wide-ux-requirements-modern-marketplace-ui-responsive-layouts-reusable-components-and-consistent-loading-error-states-for-all-network-operations-using-react-query",
+      "featureTitle": "Add app-wide UX requirements: modern marketplace UI, responsive layouts, reusable components, and consistent loading/error states for all network operations using React Query.",
+      "files": [
+        "frontend/src/components/common/EmptyState.tsx",
+        "frontend/src/components/common/ErrorState.tsx",
+        "frontend/src/components/common/LoadingState.tsx",
+        "frontend/src/pages/orders/OrderDetailPage.tsx",
+        "frontend/src/pages/services/ServiceDetailPage.tsx",
+        "frontend/src/pages/services/ServicesListPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-choose-and-apply-a-coherent-visual-theme-for-the-marketplace-colors-typography-spacing-and-component-styling-and-enforce-it-consistently-across-all-pages-avoid-a-blue-purple-primary-palette-unless-explicitly-required",
+      "featureTitle": "Choose and apply a coherent visual theme for the marketplace (colors, typography, spacing, and component styling) and enforce it consistently across all pages; avoid a blue/purple primary palette unless explicitly required.",
+      "files": [
+        "frontend/src/components/layout/AppLayout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-provide-project-documentation-in-readme-md-covering-project-description-feature-list-tech-stack-as-implemented-environment-config-variables-how-to-run-locally-on-the-internet-computer-tooling-and-optional-stripe-setup",
+      "featureTitle": "Provide project documentation in README.md covering: project description, feature list, tech stack (as implemented), environment/config variables, how to run locally on the Internet Computer tooling, and optional Stripe setup.",
+      "files": [
+        "frontend/README.md"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

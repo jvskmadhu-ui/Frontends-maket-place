@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Build a complete full-stack freelancer marketplace (Fiverr/Upwork-style) with client/freelancer/admin roles, gig listings, orders, optional Stripe payments, real-time chat, reviews, dashboards, seeding, and documentation; deliver as a runnable project structured into /client and /server and exportable as a ZIP for GitHub.",
+  "architectural_notes": [
+    "Required tech stack: React (Vite or Next) + Tailwind + React Router + React Hook Form + Zod/Yup + Axios; Backend: Node + Express + MongoDB/Mongoose + JWT + bcrypt; optional Stripe; Socket.io; Multer + Cloudinary/local fallback.",
+    "Project must run locally after npm install; include .env.example and README with setup instructions and env vars.",
+    "Chat messages must be tied to a specific order and persisted in MongoDB.",
+    "Stripe integration must be optional and not crash when keys are missing.",
+    "Admin role is basic: view users/gigs and delete users or gigs."
+  ],
+  "known_issues": [
+    "Automated build/ZIP generation failed multiple times due to request complexity/platform limitations; may require simplifying scope or building in smaller milestones to succeed."
+  ],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-implement-internet-identity-authentication-and-persist-a-user-profile-that-includes-role-selection-client-freelancer-admin-with-role-based-access-control-enforced-across-the-app",
+      "title": "Implement Internet Identity authentication and persist a user profile that includes role selection (Client, Freelancer, Admin) with role-based access control enforced across the app.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-backend-data-models-and-crud-apis-for-freelancer-gigs-with-fields-title-description-category-price-delivery-time-and-image-urls-include-public-gig-listing-and-gig-detail-retrieval",
+      "title": "Create backend data models and CRUD APIs for freelancer gigs with fields: title, description, category, price, delivery time, and image URLs; include public gig listing and gig detail retrieval.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-browse-search-for-gigs-keyword-search-filter-by-category-and-price-range-and-sort-by-newest-and-price",
+      "title": "Implement browse/search for gigs: keyword search, filter by category and price range, and sort by newest and price.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-order-system-where-a-client-can-purchase-a-gig-and-create-an-order-support-order-statuses-pending-in-progress-delivered-completed-enforce-role-based-transitions-freelancer-updates-status-client-marks-completed",
+      "title": "Implement an order system where a Client can purchase a gig and create an order; support order statuses: Pending, In Progress, Delivered, Completed; enforce role-based transitions (Freelancer updates status; Client marks completed).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-messaging-between-client-and-freelancer-linked-to-a-specific-order-with-persistent-history-stored-in-the-backend-use-a-non-realtime-ux-polling-refresh-compatible-with-platform-constraints",
+      "title": "Implement messaging between client and freelancer linked to a specific order, with persistent history stored in the backend; use a non-realtime UX (polling/refresh) compatible with platform constraints.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-reviews-and-ratings-only-the-client-can-leave-a-1-5-star-review-after-an-order-is-completed-show-reviews-on-the-gig-page-and-compute-display-average-rating",
+      "title": "Implement reviews and ratings: only the Client can leave a 1–5 star review after an order is Completed; show reviews on the gig page and compute/display average rating.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-role-based-dashboards-client-my-orders-messages-profile-freelancer-my-gigs-orders-earnings-summary-messages-admin-view-users-view-gigs-delete-users-gigs",
+      "title": "Create role-based dashboards: Client (My Orders, Messages, Profile), Freelancer (My Gigs, Orders, Earnings summary, Messages), Admin (view users, view gigs, delete users/gigs).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-optional-stripe-payments-that-fail-gracefully-provide-a-configuration-driven-payment-step-and-store-payment-status-on-orders-when-stripe-keys-config-are-missing-the-app-still-runs-and-users-can-create-orders-without-crashing",
+      "title": "Add optional Stripe payments that fail gracefully: provide a configuration-driven payment step and store payment status on orders; when Stripe keys/config are missing, the app still runs and users can create orders without crashing.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-app-wide-ux-requirements-modern-marketplace-ui-responsive-layouts-reusable-components-and-consistent-loading-error-states-for-all-network-operations-using-react-query",
+      "title": "Add app-wide UX requirements: modern marketplace UI, responsive layouts, reusable components, and consistent loading/error states for all network operations using React Query.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-choose-and-apply-a-coherent-visual-theme-for-the-marketplace-colors-typography-spacing-and-component-styling-and-enforce-it-consistently-across-all-pages-avoid-a-blue-purple-primary-palette-unless-explicitly-required",
+      "title": "Choose and apply a coherent visual theme for the marketplace (colors, typography, spacing, and component styling) and enforce it consistently across all pages; avoid a blue/purple primary palette unless explicitly required.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-provide-project-documentation-in-readme-md-covering-project-description-feature-list-tech-stack-as-implemented-environment-config-variables-how-to-run-locally-on-the-internet-computer-tooling-and-optional-stripe-setup",
+      "title": "Provide project documentation in README.md covering: project description, feature list, tech stack (as implemented), environment/config variables, how to run locally on the Internet Computer tooling, and optional Stripe setup.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Project scaffolding with required repo structure (/client React+Tailwind, /server Node+Express, .env.example, README) and local runnable setup",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "JWT authentication with role-based access (client/freelancer/admin), protected routes, bcrypt password hashing",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Gig management (freelancer CRUD) with fields, images upload (Multer + Cloudinary or local fallback), public listing and gig detail pages",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Browse/search gigs with keyword search, category/price filters, and sorting (newest/price)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Order system: purchase gig, persist orders, and manage statuses (Pending/In Progress/Delivered/Completed) with client/freelancer actions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Payments integration (optional Stripe) that fails gracefully if keys are missing; store payment status in DB",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Real-time chat using Socket.io between client and freelancer, linked to an order, with persisted message history",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Reviews & ratings: client can review only after completion, 1–5 stars, show on gig page with average rating",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Role-based dashboards: Client (orders/messages/profile), Freelancer (gigs/orders/earnings/messages), Admin (view/delete users & gigs)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Seed database with sample users and gigs; ensure frontend-backend integration via Axios and include loading/error states",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-21",
+      "summary": "Seed the backend with sample data: at least one Client, one Freelancer, an Admin principal configuration entry, and multiple gigs; ensure the UI has sample content immediately after deployment.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Freelancer Marketplace Platform",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
